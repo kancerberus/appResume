@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+psycopg[binary]
+email-validator
+pwdlib[argon2]
+python-dotenv
+PyJWT[crypto]
+playwright
+groq
+pypdf

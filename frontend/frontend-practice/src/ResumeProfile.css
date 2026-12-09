@@ -1,0 +1,29 @@
+.resume-profile { padding: 20px clamp(16px, 3vw, 36px); }
+.profile-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.profile-grid { display: grid; gap: 14px; min-width: 0; padding: 0; margin: 0; border: 0; align-items: start; }
+.profile-card { min-width: 0; background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+.profile-card h2, .profile-heading { font-size: 20px; font-weight: 720; }
+.profile-card > h2, .profile-card .profile-row:first-child { margin-bottom: 12px; }
+.profile-card label { display: grid; align-content: start; gap: 5px; font-weight: 600; }
+.profile-card small, #skill-help { font-size: .77rem; font-weight: 400; color: #686257; }
+.profile-card textarea { margin-top: 3px; }
+.profile-row, .profile-save { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.profile-row > :first-child { flex: 1; min-width: 100px; }
+.skill-list { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 6px 0; list-style: none; }
+.skill-list li { display: flex; align-items: center; gap: 4px; border-radius: 20px; padding: 2px 4px 2px 10px; background: #ebe7dc; }
+.skill-list button { padding: 0 5px; border: 0; background: transparent; }
+#skill-help { margin-top: 6px; }
+.history-entry { position: relative; min-width: 0; margin: 10px 0 0; padding: 12px; border: 1px solid var(--border); border-radius: 8px; }
+.history-entry legend { padding: 0 5px; }
+.history-entry .profile-fields { margin-top: 18px; }
+.history-entry > label { margin-top: 10px; }
+.resume-app .remove-entry { position: absolute; right: 8px; top: 0; padding: 4px; display: grid; place-items: center; }
+.profile-save { justify-content: flex-end; margin-top: 16px; }
+.profile-save [role='alert'], .resume-profile [role='alert'] { color: #8b2724; }
+.application-sidebar nav a { display: flex; align-items: center; gap: 9px; }
+.application-sidebar nav svg { flex: none; }
+@media (max-width: 360px) { .profile-fields { grid-template-columns: 1fr; } }
+
+.import-help { margin-bottom: 12px; }
+.import-actions { margin-top: 10px; align-items: end; }
+
